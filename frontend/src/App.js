@@ -79,6 +79,7 @@ function App() {
             </Route>
           </Routes>
         </BrowserRouter>
+        <Toaster />
       </AuthProvider>
     </div>
   );
