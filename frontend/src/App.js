@@ -39,13 +39,6 @@ const CalendarPage = () => (
   </div>
 );
 
-const GalleryPage = () => (
-  <div className="text-center py-12">
-    <h2 className="text-2xl font-bold text-slate-800 mb-4">Galeri Dokumentasi</h2>
-    <p className="text-slate-600">Halaman galeri dokumentasi akan segera hadir</p>
-  </div>
-);
-
 const ReportsPage = () => (
   <div className="text-center py-12">
     <h2 className="text-2xl font-bold text-slate-800 mb-4">Laporan</h2>
