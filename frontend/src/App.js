@@ -9,6 +9,7 @@ import { StudentsPage } from "./components/StudentsPage";
 import { AttendancePage } from "./components/AttendancePage";
 import { PermissionsPage } from "./components/PermissionsPage";
 import { AnnouncementsPage } from "./components/AnnouncementsPage";
+import { GalleryPage } from "./components/GalleryPage";
 import { Toaster } from "./components/ui/toaster";
 
 // Protected Route Component
