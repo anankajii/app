@@ -37,13 +37,6 @@ const CalendarPage = () => (
   </div>
 );
 
-const AnnouncementsPage = () => (
-  <div className="text-center py-12">
-    <h2 className="text-2xl font-bold text-slate-800 mb-4">Pengumuman</h2>
-    <p className="text-slate-600">Halaman pengumuman akan segera hadir</p>
-  </div>
-);
-
 const GalleryPage = () => (
   <div className="text-center py-12">
     <h2 className="text-2xl font-bold text-slate-800 mb-4">Galeri Dokumentasi</h2>
