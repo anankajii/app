@@ -5,6 +5,10 @@ import { AuthProvider, useAuth } from "./contexts/AuthContext";
 import { Layout } from "./components/Layout";
 import { Login } from "./components/Login";
 import { Dashboard } from "./components/Dashboard";
+import { StudentsPage } from "./components/StudentsPage";
+import { AttendancePage } from "./components/AttendancePage";
+import { PermissionsPage } from "./components/PermissionsPage";
+import { AnnouncementsPage } from "./components/AnnouncementsPage";
 
 // Protected Route Component
 const ProtectedRoute = ({ children }) => {
