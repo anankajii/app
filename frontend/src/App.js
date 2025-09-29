@@ -29,26 +29,6 @@ const ProtectedRoute = ({ children }) => {
 };
 
 // Placeholder components for other routes
-const StudentsPage = () => (
-  <div className="text-center py-12">
-    <h2 className="text-2xl font-bold text-slate-800 mb-4">Data Siswa</h2>
-    <p className="text-slate-600">Halaman manajemen data siswa akan segera hadir</p>
-  </div>
-);
-
-const AttendancePage = () => (
-  <div className="text-center py-12">
-    <h2 className="text-2xl font-bold text-slate-800 mb-4">Absensi Siswa</h2>
-    <p className="text-slate-600">Halaman absensi siswa akan segera hadir</p>
-  </div>
-);
-
-const PermissionsPage = () => (
-  <div className="text-center py-12">
-    <h2 className="text-2xl font-bold text-slate-800 mb-4">Perizinan</h2>
-    <p className="text-slate-600">Halaman perizinan akan segera hadir</p>
-  </div>
-);
 
 const CalendarPage = () => (
   <div className="text-center py-12">
